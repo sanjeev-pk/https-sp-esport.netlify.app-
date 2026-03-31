@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     button.addEventListener('click', () => {
         if (navigator.vibrate) {
             // More noticeable vibration pattern (similar to system back click/feedback)
-            navigator.vibrate([85, 30, 85]); // Vibrate for 100ms, pause for 50ms, then vibrate for another 100ms
+            navigator.vibrate([150, 40, 150]); // Vibrate for 100ms, pause for 50ms, then vibrate for another 100ms
         }
         window.open(whatsAppURL, '_blank', 'noopener,noreferrer');
     });
