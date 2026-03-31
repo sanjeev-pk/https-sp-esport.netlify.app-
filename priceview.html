@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prize & Rules — Free Fire Tournament</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background: radial-gradient(circle at top, rgb(0, 0, 0) 0%, #0a4e4e 65%);
+      color: #eef2ff;
+    }
+
+    .price-header {
+      padding: 2rem 1rem 1rem;
+      text-align: center;
+    }
+
+    .price-header h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: 0.06em;
+      margin: 0;
+      color: #ffcc33;
+      text-shadow: 0 0 18px rgba(255, 204, 51, 0.65);
+    }
+
+    .price-header p {
+      margin: 0.75rem auto 0;
+      max-width: 42rem;
+      color: rgba(238, 242, 255, 0.85);
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+
+    .price-panel {
+      max-width: 960px;
+      margin: 2rem auto 4rem;
+      padding: 1.75rem 1.25rem;
+      border-radius: 1.5rem;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.041), rgba(15, 10, 30, 0.75));
+      box-shadow: 0 20px 40px rgba(209, 201, 201, 0.425);
+      border: 1px solid rgba(255, 254, 254, 0.12);
+      backdrop-filter: blur(12px);
+    }
+
+    .price-panel h2 {
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+      font-size: 1.5rem;
+      color: #ffd966;
+      text-shadow: 0 0 10px rgba(255, 217, 102, 0.6);
+    }
+
+   
+
+    .price-panel .highlight {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #a1ffce;
+    }
+
+    .price-panel .grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .price-panel .grid-2 {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .price-panel .card {
+      padding: 1rem 1.25rem;
+      border-radius: 1rem;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 10px 18px rgba(0, 0, 0, 0.45);
+    }
+
+    .price-panel .card h3 {
+      margin: 0;
+      font-size: 1.1rem;
+      color: #ffb347;
+    }
+
+    .price-panel .card p {
+      margin: 0.5rem 0 0;
+      color: rgba(238, 242, 255, 0.8);
+      line-height: 1.5;
+    }
+
+    .price-panel ul {
+      padding-left: 1.1rem;
+      margin: 0.5rem 0 0;
+      list-style: none;
+    }
+
+    .price-panel ul li {
+      margin: 0.5rem 0;
+      padding-left: 1.35rem;
+      position: relative;
+      color: rgba(238, 242, 255, 0.85);
+      line-height: 1.55;
+    }
+
+    .price-panel ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0.25rem;
+      color: #7c49ff;
+    }
+
+    .price-panel .rule {
+      background: rgba(255, 255, 255, 0.06);
+      border-left: 4px solid rgba(251, 129, 129, 0.85);
+      padding: 1rem 1.25rem;
+      border-radius: 0.9rem;
+      margin-top: 0.75rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .price-panel .button-row {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .price-panel a.btn {
+      min-width: 170px;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .price-panel {
+        padding: 1.25rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">☯sᎮ Ꮆᴀᴍɪɴɢ모࿐</a>
+      <nav class="nav">
+        <a href="index.html#home" class="nav__link">Home</a>
+        <a href="index.html#tournaments" class="nav__link">Tournaments</a>
+        <a href="index.html#teams" class="nav__link">Teams</a>
+        <a href="index.html#players" class="nav__link">Players</a>
+        <a id="navLoginBtn" href="#" class="nav__link nav__link--cta">Login</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="price-header">
+      <h1>🔥 FREE FIRE TOURNAMENT 🔥</h1>
+      <p class="highlight">This page has everything you need: prize details, reward rules, support contacts, and the official privacy policy.</p>
+    </section>
+
+    
+      <div class="section" style="padding: 30px 0 30px 0;">
+        <h2>📜 Tournament Rules</h2>
+        <div class="rule">
+          
+          <ul>
+            <li>Camping करके खेलते हुए पकड़े जाने पर <strong>1 महीने तक ID ban</strong> किया जा सकता है।</li>
+            <li>Team-up करके खेलने पर <strong>ID report</strong> किया जाएगा, इसलिए सावधानी रखें।</li>
+            <li>Organizer का decision final होगा।</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section" style="padding: 30px 0 30px 0;">
+        <h2>📞 Support / Contact</h2>
+        <div class="card">
+          <p><strong>Contact Number</strong> (Support Hours: 7:00 AM – 7:00 PM)</p>
+          <p class="highlight" style="font-size:1.1rem;">7368879970</p>
+          <p><strong>Email Support</strong></p>
+          <p class="highlight">rajeevpsdc23@gmail.com</p>
+          <p style="margin-top:0.75rem; font-size:0.95rem; color: rgba(238, 242, 255, 0.7);">Please contact only during support hours for registration-related issues.</p>
+        </div>
+      </div>
+
+      <div class="section" style="padding: 30px 0 30px 0;">
+        <h2>🔒 Privacy Policy</h2>
+        <div class="rule">
+          <ul>
+            <li>Information provided will be used only for tournament registration and communication.</li>
+            <li>Personal details will not be shared with third parties without permission.</li>
+            <li>Organizer will take reasonable steps to keep your information secure.</li>
+            <li>By submitting the form, you agree to the tournament rules and this privacy policy.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="button-row">
+        <a class="btn btn--primary" href="index.html">Back to Home</a>
+        <a class="btn btn--secondary" href="index.html#games">See Tournament List</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>About Game</h3>
+          <p>Free Fire is a popular battle royale game where players compete, survive, and win exciting rewards in intense matches.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul class="footer-list">
+            <li><a href="#" class="popup-link" data-popup="privacy">Privacy Policy</a></li>
+            <li><a href="#" class="popup-link" data-popup="terms">Terms & Conditions</a></li>
+            <li><a href="#" class="popup-link" data-popup="fairplay">Fair Play Rules</a></li>
+            <li><a href="#" class="popup-link" data-popup="support">Contact Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Support</h3>
+          <p><strong>Support Time:</strong> 7:00 AM – 7:00 PM</p>
+          <p><strong>Email:</strong> <a href="mailto:support@example.com">support@example.com</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Important Notice</h3>
+          <p>Eligible winners will receive the prize via UPI | Paytm | PhonePe | Google Pay.</p>
+          <p class="footer-note">By using this website, you agree to our Privacy Policy and tournament rules.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Gaming Tournament. All Rights Reserved.</p>
+        <a href="#" class="footer-link">Privacy Policy</a>
+      </div>
+
+      <div class="footer-privacy">
+        <p>• This website is a genuine and official platform created for gaming tournaments. It is not involved in any kind of fraud or misleading activity.</p>
+        <p>• We collect only basic information such as your name, email, or phone number when you register for the tournament.</p>
+        <p>• Your personal data is kept secure and will not be shared, sold, or used anywhere without your permission.</p>
+        <p>• The information you provide is used only for tournament registration, communication, and support purposes.</p>
+        <p>• We respect your privacy and take appropriate steps to protect your data.</p>
+        <p>• Our platform follows fair and transparent rules to ensure a safe experience for all users.</p>
+        <p>• If you are eligible for the prize, the payment will be sent via UPI, Paytm, PhonePe, or Google Pay.</p>
+        <p>• By using this website, you agree to our Privacy Policy and tournament rules.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login modal (managed by script.js) -->
+  <div id="loginModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__overlay"></div>
+    <div class="modal__panel">
+      <button class="modal__close" aria-label="Close login">×</button>
+      <div class="modal__body">
+        <div class="login-card">
+          <div id="loginAvatar" class="login-card__thumb" title="Click to upload avatar">
+            
+          </div>
+          <input id="loginPhotoInput" type="file" accept="image/*" style="display:none" />
+
+          <div>
+            <h2 class="login-card__title">Player Login</h2>
+            <p class="login-card__subtitle">Enter your name and last 4 digits to join tournaments.</p>
+          </div>
+
+          <label>
+            <span>Name</span>
+            <input id="loginName" type="text" placeholder="Your name" autocomplete="name" />
+          </label>
+          <label>
+            <span>Last 4 digits</span>
+            <input id="loginLast4" type="text" maxlength="4" placeholder="1234" inputmode="numeric" />
+          </label>
+
+          <button id="loginSubmit" class="btn btn--primary" type="button">Save & Continue</button>
+          <button id="logoutButton" class="btn btn--secondary" type="button">Logout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Info popup modal -->
+  <div id="infoModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__overlay"></div>
+    <div class="modal__panel">
+      <button class="modal__close" aria-label="Close info">×</button>
+      <div class="modal__body" id="infoModalBody">
+        <!-- Content set via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
